@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6AB86355-C8C9-48D9-9258-1168E9AE1589}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MLNetPrediction.Api", "src\MLNetPrediction.Api\MLNetPrediction.Api.csproj", "{342616B0-C3B7-49DB-9D44-676B7AE69E3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MLNetPrediction.Trainer", "src\MLNetPrediction.Trainer\MLNetPrediction.Trainer.csproj", "{A5D8D319-C820-451B-806C-D2AA1A437761}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{342616B0-C3B7-49DB-9D44-676B7AE69E3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{342616B0-C3B7-49DB-9D44-676B7AE69E3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{342616B0-C3B7-49DB-9D44-676B7AE69E3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{342616B0-C3B7-49DB-9D44-676B7AE69E3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5D8D319-C820-451B-806C-D2AA1A437761}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5D8D319-C820-451B-806C-D2AA1A437761}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5D8D319-C820-451B-806C-D2AA1A437761}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5D8D319-C820-451B-806C-D2AA1A437761}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{342616B0-C3B7-49DB-9D44-676B7AE69E3A} = {6AB86355-C8C9-48D9-9258-1168E9AE1589}
+		{A5D8D319-C820-451B-806C-D2AA1A437761} = {6AB86355-C8C9-48D9-9258-1168E9AE1589}
+	EndGlobalSection
+EndGlobal
